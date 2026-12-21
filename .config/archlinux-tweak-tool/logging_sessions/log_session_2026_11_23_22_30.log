@@ -1,0 +1,56 @@
+[INFO] Session log: /home/pd0rk1n/.config/archlinux-tweak-tool/logging_sessions/log_session_2026_11_23_22_30.log
+[INFO] ATT application activated
+[INFO] For terminal operations and full transparency, alacritty must be installed
+[INFO] Desktop: kde
+[INFO] Full desktop detected — using HeaderBar titlebar
+[SUB] Ensuring application directories
+[SUB] Ensuring /root/.config directories
+[SUB] Setting up icon/cursor theme defaults
+[SUB] Setting up fastfetch config
+[INFO] Building Accessibility page
+[SUB] Backing up GTK + Qt theme config
+[INFO]   ATT runs as root; copying user GTK 3/4 + Qt (Kvantum/qt5ct/qt6ct) config so apps respect your desktop theme
+[SUB] Backing up system config files
+[SUB] Backing up user config files
+[SUB] Checking file permissions
+[INFO] For terminal operations and full transparency, alacritty must be installed.
+[INFO] Building Hybrid graphics page
+[SUB] Tune /etc/makepkg.conf — use all 8 cores (-j8)
+  File:          /etc/makepkg.conf
+  New MAKEFLAGS: -j8
+  Before:        MAKEFLAGS="-j8"
+  After:         MAKEFLAGS="-j8"
+[OK] MAKEFLAGS set to -j8 in /etc/makepkg.conf
+[INFO] Why this matters: MAKEFLAGS controls how many parallel jobs makepkg uses
+[INFO] when building AUR packages or compiling from source. Arch ships
+[INFO] '#MAKEFLAGS="-j2"' commented out, so the stock default is effectively
+[INFO] single-threaded. On your 8-core CPU this leaves a lot of speed
+[INFO] on the table — many AUR builds drop from minutes to seconds.
+[TIP] To revert: click 'Restore backup' (uses /etc/makepkg.conf-bak).
+[SUB] Disable ananicy Service
+[OK] ananicy-cpp service disabled
+[SUB] Enable preload Service
+[OK] preload service enabled
+[SUB] Reading user systemd services
+[INFO]   44 active user services (1 custom)
+[SUB] Reading user systemd services
+[INFO]   44 active user services (1 custom)
+[INFO] Shells tab loaded — active shell: fish
+[INFO] Refreshing themer dropdowns after desktop change...
+[OK] Themer dropdowns refreshed
+[TIP] Store your wallpapers in ~/Templates/wallpapers — variety picks them up automatically
+[INFO] Wallpaper picker: folder remembered in /home/pd0rk1n/.config/archlinux-tweak-tool/att_settings.json
+[INFO] Wallpaper picker: 8 images found in /usr/share/archlinux-tweak-tool/walls and its subfolders
+[SUB] Removing Orca (screen reader)...
+[OK] Orca (screen reader) removed
+[SUB] Removing Onboard (on-screen keyboard)...
+[OK] Onboard (on-screen keyboard) removed
+[INFO] 56 arc themes available to install
+[INFO] Building Backup page
+[INFO] Building Btrfs page
+[INFO] 65 celestial themes available to install
+[INFO] Desktop — nemesis_repo: enabled, chaotic-aur: enabled
+[INFO] fastfetch is installed
+[INFO] Building Icons Horst page (Surfn + Neo Candy Horst folder variants)
+[INFO] Neo Candy icons available to install: 96
+[INFO] ATT closing

@@ -1,0 +1,13 @@
+Timestamp:      2026-10-23 23:15:55
+Result:         SUCCESS
+Duration:       10m 29s
+Build folder:   /home/pd0rk1n
+nvidia_driver:  open
+kernel:         linux-cachyos
+Host:           CachyOS
+archiso:        archiso 91-1
+ISO:            kiro-v26.10.23-x86_64.iso
+ISO size:       4.72 GB
+sha256:         4738578de787d7da02f2f4036b99a9a2b5eaf9ece48f8405adf8c728417c77ab
+sha1:         0dee7180ad0f8d1b9d27697c459460852fbfc4ab
+md5:         213bfb8fad351031cd3d5739698a7ad6

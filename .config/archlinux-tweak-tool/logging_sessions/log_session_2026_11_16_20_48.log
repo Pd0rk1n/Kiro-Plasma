@@ -1,0 +1,43 @@
+[INFO] Session log: /home/pd0rk1n/.config/archlinux-tweak-tool/logging_sessions/log_session_2026_11_16_20_48.log
+[INFO] ATT application activated
+[INFO] For terminal operations and full transparency, alacritty must be installed
+[INFO] Desktop: kde
+[INFO] Full desktop detected — using HeaderBar titlebar
+[SUB] Ensuring application directories
+[SUB] Ensuring /root/.config directories
+[SUB] Setting up icon/cursor theme defaults
+[SUB] Setting up fastfetch config
+[INFO] Building Accessibility page
+[SUB] Backing up GTK + Qt theme config
+[INFO]   ATT runs as root; copying user GTK 3/4 + Qt (Kvantum/qt5ct/qt6ct) config so apps respect your desktop theme
+[SUB] Backing up system config files
+[SUB] Backing up user config files
+[SUB] Checking file permissions
+[INFO] For terminal operations and full transparency, alacritty must be installed.
+[INFO] Building Backup page
+[INFO] Building Btrfs page
+[INFO] Desktop — nemesis_repo: enabled, chaotic-aur: enabled
+
+[SECTION] Wayland page: remove requested for Wayfire
+
+[SECTION] Removing Wayland WM(s): Wayfire
+[OK] Wayland removal finished: Wayfire
+[INFO] Building Hybrid graphics page
+[INFO] Neo Candy icons available to install: 96
+[SUB] Showing installed Neo Candy icon themes...
+[SUB] Found 2 Neo Candy icon packages installed
+[INFO]   neo-candy-dracul-icons-git, neo-candy-icons-git
+[INFO] Surfn icons available to install: 103
+[INFO] ISO page loaded — Kiro ISO Builder showcase
+[INFO] Kernels page: CPU Scheduler (scx-manager) pointer shown
+[INFO] Kernels available to install: 33 total (6 standard, 27 chaotic-AUR)
+[INFO] Setting default boot entry to: Linux CachyOS — linux-cachyos
+[OK] Default boot entry set to: Linux CachyOS — linux-cachyos — Reboot to verify
+[INFO] Locale page built with tabs: Language, Keyboard, Timezone, Language Packs
+[INFO] Language packs for en_CA.UTF-8: firefox-i18n-en-ca, hunspell-en_ca
+[INFO] Plymouth: 12 installed theme(s)
+[INFO] Plymouth: 84 AUR theme(s) available
+[SUB] Reading user systemd services
+[INFO]   38 active user services (1 custom)
+[INFO] Shells tab loaded — active shell: fish
+[INFO] ATT closing

@@ -1,0 +1,10 @@
+Timestamp:      2026-10-17 22:32:43
+Result:         FAILED (exit 1)
+Duration:       1m 39s
+Build folder:   /home/pd0rk1n
+nvidia_driver:  open
+kernel:         linux-cachyos linux-cachyos-bore
+Host:           CachyOS
+archiso:        archiso 91-1
+ISO:            (none produced)
+ISO size:       -

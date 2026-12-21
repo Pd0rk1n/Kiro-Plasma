@@ -1,0 +1,14 @@
+[General]
+loginMode=emptySession
+
+[LegacySession: saved at previous logout]
+count=0
+
+[Session: saved at previous logout]
+clientId1=1018810810ccb000179158973200000009660000
+count=1
+discardCommand1[$e]=rm,-f,$HOME/.cache/sessions/Thunar-1018810810ccb000179158973200000009660000
+program1=Thunar
+restartCommand1=Thunar,--sm-client-id,1018810810ccb000179158973200000009660000,--daemon
+restartStyleHint1=0
+userId1=pd0rk1n

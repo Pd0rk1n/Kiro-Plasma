@@ -1,0 +1,45 @@
+2026/12/17-22:09:00.341 5 Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/MANIFEST-000001
+2026/12/17-22:09:00.342 5 Recovering log #3576
+2026/12/17-22:09:00.343 5 Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/003576.log 
+2026/12/17-22:09:15.565 9 Level-0 table #3580: started
+2026/12/17-22:09:15.566 9 Level-0 table #3580: 31775 bytes OK
+2026/12/17-22:09:15.568 9 Delete type=0 #3576
+2026/12/18-03:20:33.089 9 Level-0 table #3582: started
+2026/12/18-03:20:33.093 9 Level-0 table #3582: 16687 bytes OK
+2026/12/18-03:20:33.097 9 Delete type=0 #3579
+2026/12/18-03:20:33.099 9 Compacting 4@0 + 1@1 files
+2026/12/18-03:20:33.130 9 Generated table #3583@0: 641 keys, 318386 bytes
+2026/12/18-03:20:33.131 9 Compacted 4@0 + 1@1 files => 318386 bytes
+2026/12/18-03:20:33.132 9 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/18-03:20:33.134 9 Delete type=2 #3582
+2026/12/18-03:20:33.134 9 Delete type=2 #3580
+2026/12/18-03:20:33.134 9 Delete type=2 #3573
+2026/12/18-03:20:33.134 9 Delete type=2 #3575
+2026/12/18-03:20:33.134 9 Delete type=2 #3577
+2026/12/18-08:41:26.082 9 Level-0 table #3585: started
+2026/12/18-08:41:26.086 9 Level-0 table #3585: 16544 bytes OK
+2026/12/18-08:41:26.090 9 Delete type=0 #3581
+2026/12/18-14:00:33.091 9 Level-0 table #3587: started
+2026/12/18-14:00:33.095 9 Level-0 table #3587: 16551 bytes OK
+2026/12/18-14:00:33.099 9 Delete type=0 #3584
+2026/12/18-19:19:33.091 5 Level-0 table #3589: started
+2026/12/18-19:19:33.095 5 Level-0 table #3589: 16445 bytes OK
+2026/12/18-19:19:33.099 5 Delete type=0 #3586
+2026/12/19-00:38:33.089 9 Level-0 table #3591: started
+2026/12/19-00:38:33.093 9 Level-0 table #3591: 16511 bytes OK
+2026/12/19-00:38:33.097 9 Delete type=0 #3588
+2026/12/19-00:38:33.098 9 Compacting 4@0 + 1@1 files
+2026/12/19-00:38:33.115 9 Generated table #3592@0: 641 keys, 318389 bytes
+2026/12/19-00:38:33.115 9 Compacted 4@0 + 1@1 files => 318389 bytes
+2026/12/19-00:38:33.116 9 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/19-00:38:33.117 9 Delete type=2 #3587
+2026/12/19-00:38:33.117 9 Delete type=2 #3591
+2026/12/19-00:38:33.117 9 Delete type=2 #3583
+2026/12/19-00:38:33.117 9 Delete type=2 #3589
+2026/12/19-00:38:33.117 9 Delete type=2 #3585
+2026/12/19-06:55:51.082 9 Level-0 table #3594: started
+2026/12/19-06:55:51.086 9 Level-0 table #3594: 16307 bytes OK
+2026/12/19-06:55:51.088 9 Delete type=0 #3590
+2026/12/20-06:19:49.472 9 Level-0 table #3596: started
+2026/12/20-06:19:49.475 9 Level-0 table #3596: 13137 bytes OK
+2026/12/20-06:19:49.478 9 Delete type=0 #3593

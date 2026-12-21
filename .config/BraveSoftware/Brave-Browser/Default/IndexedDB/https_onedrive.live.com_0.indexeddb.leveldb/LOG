@@ -1,0 +1,5 @@
+2026/10/17-04:07:48.329 30e5fa Creating DB /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_onedrive.live.com_0.indexeddb.leveldb since it was missing.
+2026/10/17-04:07:48.331 30e5fa Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_onedrive.live.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/17-04:08:18.809 30e5f8 Level-0 table #5: started
+2026/10/17-04:08:18.823 30e5f8 Level-0 table #5: 1572734 bytes OK
+2026/10/17-04:08:18.824 30e5f8 Delete type=0 #3

@@ -1,0 +1,3 @@
+bus-name=:1.113
+interface=com.transmissionbt.Transmission
+path=/com/transmissionbt/Transmission

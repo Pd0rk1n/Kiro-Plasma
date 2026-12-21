@@ -1,0 +1,9 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+raw.githubusercontent.com	0	0	1793580238	31536000
+kirodubes.github.io	0	0	1793580235	31556952
+geo.mirror.pkgbuild.com	0	1	1793580233	31536000
+mirrors.logal.dev	0	1	1792290787	31536000
+github.com	0	1	1793580227	31536000
+archlinux.org	0	1	1793580227	31536000

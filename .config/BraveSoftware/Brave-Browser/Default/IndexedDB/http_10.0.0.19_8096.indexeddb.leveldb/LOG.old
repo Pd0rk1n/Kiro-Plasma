@@ -1,0 +1,73 @@
+2026/12/15-21:33:40.747 1966 Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/http_10.0.0.19_8096.indexeddb.leveldb/MANIFEST-000001
+2026/12/15-21:33:40.748 1966 Recovering log #3278
+2026/12/15-21:33:40.750 1966 Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/http_10.0.0.19_8096.indexeddb.leveldb/003278.log 
+2026/12/15-21:38:21.289 1979 Level-0 table #3282: started
+2026/12/15-21:38:21.294 1979 Level-0 table #3282: 4287658 bytes OK
+2026/12/15-21:38:21.295 1979 Delete type=0 #3278
+2026/12/15-21:38:51.952 196a Compacting 2@0 + 1@1 files
+2026/12/15-21:38:51.963 196a Generated table #3283@0: 5440 keys, 240536 bytes
+2026/12/15-21:38:51.963 196a Compacted 2@0 + 1@1 files => 240536 bytes
+2026/12/15-21:38:51.964 196a compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/16-07:11:07.802 1979 Compacting 1@1 + 1@2 files
+2026/12/16-07:11:07.806 1979 Generated table #3284@1: 36 keys, 195834 bytes
+2026/12/16-07:11:07.806 1979 Compacted 1@1 + 1@2 files => 195834 bytes
+2026/12/16-07:11:07.807 1979 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/16-07:11:07.807 1979 Delete type=2 #3279
+2026/12/16-07:11:07.807 1979 Delete type=2 #3277
+2026/12/16-07:11:07.807 1979 Delete type=2 #3282
+2026/12/16-09:46:34.578 196a Level-0 table #3286: started
+2026/12/16-09:46:34.592 196a Level-0 table #3286: 2171190 bytes OK
+2026/12/16-09:46:34.594 196a Delete type=2 #3283
+2026/12/16-09:46:34.594 196a Delete type=0 #3281
+2026/12/16-09:46:34.594 196a Delete type=2 #3275
+2026/12/16-12:02:54.916 1979 Compacting 1@1 + 1@2 files
+2026/12/16-12:02:54.926 1979 Generated table #3287@1: 22 keys, 677 bytes
+2026/12/16-12:02:54.926 1979 Compacted 1@1 + 1@2 files => 677 bytes
+2026/12/16-12:02:54.927 1979 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/16-12:02:54.927 1979 Delete type=2 #3284
+2026/12/16-12:02:54.927 1979 Delete type=2 #3286
+2026/12/17-06:19:52.098 1966 Level-0 table #3289: started
+2026/12/17-06:19:52.110 1966 Level-0 table #3289: 2004958 bytes OK
+2026/12/17-06:19:52.112 1966 Delete type=0 #3285
+2026/12/17-06:50:40.093 197a Level-0 table #3291: started
+2026/12/17-06:50:40.103 197a Level-0 table #3291: 4255290 bytes OK
+2026/12/17-06:50:40.104 197a Delete type=0 #3288
+2026/12/17-07:49:34.245 1979 Level-0 table #3293: started
+2026/12/17-07:49:34.251 1979 Level-0 table #3293: 4238535 bytes OK
+2026/12/17-07:49:34.252 1979 Delete type=0 #3290
+2026/12/17-08:29:33.094 1979 Level-0 table #3295: started
+2026/12/17-08:29:33.101 1979 Level-0 table #3295: 4234965 bytes OK
+2026/12/17-08:29:33.103 1979 Delete type=0 #3292
+2026/12/17-09:03:47.093 197a Level-0 table #3297: started
+2026/12/17-09:03:47.101 197a Level-0 table #3297: 4235481 bytes OK
+2026/12/17-09:03:47.102 197a Delete type=0 #3294
+2026/12/17-09:03:47.103 197a Compacting 4@0 + 1@1 files
+2026/12/17-09:03:47.134 197a Generated table #3298@0: 11726 keys, 391223 bytes
+2026/12/17-09:03:47.134 197a Compacted 4@0 + 1@1 files => 391223 bytes
+2026/12/17-09:03:47.135 197a compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/17-17:29:07.311 1979 Level-0 table #3300: started
+2026/12/17-17:29:07.318 1979 Level-0 table #3300: 4277157 bytes OK
+2026/12/17-17:29:07.320 1979 Delete type=0 #3296
+2026/12/17-17:29:07.320 1979 Delete type=2 #3295
+2026/12/17-17:29:07.320 1979 Delete type=2 #3291
+2026/12/17-17:29:07.320 1979 Delete type=2 #3293
+2026/12/17-17:29:07.320 1979 Delete type=2 #3297
+2026/12/17-17:29:07.320 1979 Delete type=2 #3289
+2026/12/17-18:29:27.775 1979 Level-0 table #3302: started
+2026/12/17-18:29:27.787 1979 Level-0 table #3302: 4201002 bytes OK
+2026/12/17-18:29:27.789 1979 Delete type=0 #3299
+2026/12/17-21:04:23.350 1979 Level-0 table #3304: started
+2026/12/17-21:04:23.355 1979 Level-0 table #3304: 4291994 bytes OK
+2026/12/17-21:04:23.356 1979 Delete type=0 #3301
+2026/12/17-21:46:59.095 1979 Level-0 table #3306: started
+2026/12/17-21:46:59.101 1979 Level-0 table #3306: 4235557 bytes OK
+2026/12/17-21:46:59.103 1979 Delete type=0 #3303
+2026/12/17-21:46:59.103 196a Compacting 4@0 + 1@1 files
+2026/12/17-21:46:59.119 196a Generated table #3307@0: 12350 keys, 275949 bytes
+2026/12/17-21:46:59.119 196a Compacted 4@0 + 1@1 files => 275949 bytes
+2026/12/17-21:46:59.120 196a compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/17-21:46:59.120 196a Delete type=2 #3306
+2026/12/17-21:46:59.120 196a Delete type=2 #3298
+2026/12/17-21:46:59.120 196a Delete type=2 #3300
+2026/12/17-21:46:59.120 196a Delete type=2 #3304
+2026/12/17-21:46:59.120 196a Delete type=2 #3302

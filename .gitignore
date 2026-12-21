@@ -1,0 +1,14 @@
+.cache/
+.cache/
+iptv.m3u
+live_only.m3u
+clean_iptv.m3u
+.cache/
+.config/BraveSoftware/Brave-Browser/extensions_crx_cache/
+.config/BraveSoftware/Brave-Browser/component_crx_cache/
+.config/BraveSoftware/Brave-Browser/Default/Service Worker/CacheStorage/
+.config/BraveSoftware/Brave-Browser/Default/Extensions/**/filters/declarative/
+.config/mozilla/firefox/*backup-crashrecovery*/
+.config/BraveSoftware/Brave-Browser/Default/Extensions/**/filters/declarative/
+.config/variety/Downloaded/
+kiro-att-backup-hyp-noc/variety/

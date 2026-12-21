@@ -1,0 +1,6 @@
+2026/12/17-22:09:01.096 661d Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/chrome-extension_mnojpmjdmbbfmejpflffifhffcmidifd_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/17-22:09:01.096 661d Recovering log #233
+2026/12/17-22:09:01.106 661d Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/chrome-extension_mnojpmjdmbbfmejpflffifhffcmidifd_0.indexeddb.leveldb/000233.log 
+2026/12/20-17:06:45.919 6621 Level-0 table #238: started
+2026/12/20-17:06:45.931 6621 Level-0 table #238: 2151269 bytes OK
+2026/12/20-17:06:45.934 6621 Delete type=0 #233

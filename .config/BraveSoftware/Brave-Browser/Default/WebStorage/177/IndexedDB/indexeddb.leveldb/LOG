@@ -1,0 +1,18 @@
+2026/11/15-00:38:42.670 18ef Creating DB /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/WebStorage/177/IndexedDB/indexeddb.leveldb since it was missing.
+2026/11/15-00:38:42.673 18ef Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/WebStorage/177/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/11/15-00:38:42.676 18ef Level-0 table #5: started
+2026/11/15-00:38:42.677 18ef Level-0 table #5: 566 bytes OK
+2026/11/15-00:38:42.678 18ef Delete type=0 #3
+2026/11/15-00:38:42.678 18ef Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/15-00:38:44.680 18e0 Level-0 table #7: started
+2026/11/15-00:38:44.681 18e0 Level-0 table #7: 249 bytes OK
+2026/11/15-00:38:44.682 18e0 Delete type=0 #4
+2026/11/15-00:38:44.682 18e0 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/11/15-00:38:44.682 18e0 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x00\x00\x002\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 21 : 0
+2026/11/15-00:38:44.682 18e0 Compacting 1@1 + 1@2 files
+2026/11/15-00:38:44.683 18e0 Generated table #8@1: 6 keys, 268 bytes
+2026/11/15-00:38:44.683 18e0 Compacted 1@1 + 1@2 files => 268 bytes
+2026/11/15-00:38:44.684 18e0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/15-00:38:44.684 18e0 Delete type=2 #5
+2026/11/15-00:38:44.684 18e0 Delete type=2 #7
+2026/11/15-00:38:44.684 18e0 Manual compaction at level-1 from '\x00\x00\x00\x002\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 21 : 0 .. (end); will stop at (end)
