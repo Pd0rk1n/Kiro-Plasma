@@ -1,0 +1,10 @@
+2026/12/20-19:30:40.048 d0cb Recovering log #3114
+2026/12/20-19:30:40.051 d0cb Delete type=3 #3113
+2026/12/20-19:30:40.051 d0cb Delete type=0 #3114
+2026/12/20-19:49:41.140 d0ba Moved #3111 to level-1 452415 bytes OK: files[ 0 1 1 0 0 0 0 ]
+2026/12/20-20:10:41.625 d0ba Compacting 1@1 + 1@2 files
+2026/12/20-20:10:41.628 d0ba Generated table #3117@1: 6 keys, 144150 bytes
+2026/12/20-20:10:41.628 d0ba Compacted 1@1 + 1@2 files => 144150 bytes
+2026/12/20-20:10:41.629 d0ba compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/20-20:10:41.629 d0ba Delete type=2 #3111
+2026/12/20-20:10:41.629 d0ba Delete type=2 #3109

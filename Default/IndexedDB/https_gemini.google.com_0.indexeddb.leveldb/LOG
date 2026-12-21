@@ -1,0 +1,5 @@
+2026/12/20-19:30:45.251 d0ba Recovering log #3
+2026/12/20-19:30:45.252 d0ba Level-0 table #3: started
+2026/12/20-19:30:45.254 d0ba Level-0 table #3: 223105 bytes OK
+2026/12/20-19:30:45.257 d0ba Delete type=3 #1
+2026/12/20-19:30:45.257 d0ba Delete type=0 #3

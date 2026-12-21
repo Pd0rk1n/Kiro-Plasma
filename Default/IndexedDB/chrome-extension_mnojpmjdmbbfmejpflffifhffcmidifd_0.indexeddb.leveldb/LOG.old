@@ -1,0 +1,5 @@
+2026/12/20-19:30:22.829 cccd Recovering log #241
+2026/12/20-19:30:22.830 cccd Level-0 table #243: started
+2026/12/20-19:30:22.832 cccd Level-0 table #243: 28426 bytes OK
+2026/12/20-19:30:22.836 cccd Delete type=0 #241
+2026/12/20-19:30:22.836 cccd Delete type=3 #239

@@ -1,0 +1,191 @@
+{
+   "browseraction_mpris_enable_on": {
+      "message": "ۋاسىتە تىزگىنىنىڭ دائىرە ئىسمىنى قوزغىتىدۇ:"
+   },
+   "browseraction_mpris_title": {
+      "message": "ۋاسىتە تىزگىنى"
+   },
+   "browseraction_title": {
+      "message": "Plasma توركۆرگۈ توپلاشتۇرۇش"
+   },
+   "general_error_host_disconnected_title": {
+      "message": "يەرلىك ساھىبخان تاسادىپىي ئۈزۈلدى."
+   },
+   "general_error_not_supported_os": {
+      "message": "بۇ كېڭەيتىلمە پەقەت Linux ۋە FreeBSD نىلا قوللايدۇ."
+   },
+   "general_error_not_supported_os_title": {
+      "message": "قوللىمايدىغان مەشغۇلات سىستېمىسى"
+   },
+   "general_error_startup_failed": {
+      "message": "«» بوغچىنىڭ توغرا ئورنىتىلىپ ۋە Plasma 5.13 ياكى يۇقىرى نەشرىنىڭ ئىجرا قىلىنىۋاتقانلىقىنى جەزملەڭ."
+   },
+   "general_error_startup_failed_title": {
+      "message": "يەرلىك ساھىبخان مۇلازىمېتىرغا باغلىنالمىدى."
+   },
+   "general_error_startup_failed_wiki_link": {
+      "message": "تېخىمۇ كۆپ ئۇچۇر ئۈچۈن قۇرۇلۇشنىڭ ۋىكى بېتىنى زىيارەت قىلىڭ"
+   },
+   "general_error_unknown": {
+      "message": "يوچۇن خاتالىق"
+   },
+   "kdeconnect_call_device": {
+      "message": "«$1» دا چاقىر"
+   },
+   "kdeconnect_open_device": {
+      "message": "«$1» دا ئاچ"
+   },
+   "kdeconnect_open_via": {
+      "message": "KDE باغلىنىشى ئارقىلىق ئاچ"
+   },
+   "options_about_bugs": {
+      "message": "ئەگەر مەسىلە بايقىسىڭىز، \u003Ca href=\"$1\">ئوچۇق كەمتۈك تىزىمى\u003C/a> ئاندىن \u003Ca href=\"$2\">كەمتۈك دوكلاتى يوللا\u003C/a> نى تەكشۈرۈڭ."
+   },
+   "options_about_changelog_link": {
+      "message": "ئۆزگىرىش خاتىرىسىنى كۆرسەت"
+   },
+   "options_about_copyright": {
+      "message": "© 2017-2020 Kai Uwe Broulik ۋە David Edmundson"
+   },
+   "options_about_created_by_kde": {
+      "message": "بۇ توركۆرگۈ كېڭەيتىلمىسىنى a href=\"$1\">KDE جامائىتى\u003C/a> قۇرغان. بۇ قۇرۇلۇش ھەققىدىكى تەپسىلاتنى \u003Ca href=\"$2\">KDE جامائىتى ۋىكى\u003C/a> بېتىدىن تاپالايسىز."
+   },
+   "options_about_donate": {
+      "message": "ئەگەر بۇ كېڭەيتىلمىنى ياقتۇرسىڭىز، \u003Ca href=\"$1\">KDE غا ئىئانە\u003C/a> قىلىشنى ئويلىشىڭ، شۇنداق بولغاندا ياخشى ئەركىن يۇمشاق دېتالنى داۋاملاشتۇرۇشىمىز مۇمكىن بولىدۇ."
+   },
+   "options_about_extension_version": {
+      "message": "كېڭەيتىلمە نەشرى: $1"
+   },
+   "options_about_host_version": {
+      "message": "مۇلازىمېتىر نەشرى: $1"
+   },
+   "options_about_kde": {
+      "message": "KDE دۇنيادىكى \u003Ca href=\"$1\">ئەركىن يۇمشاق دېتال\u003C/a> ئۈچۈن ئۆزىنى ئاتىغان، يۇمشاق دېتال ئىنژېنېرى، گۈزەل-سەنئەت خادىمى،  يازغۇچى، تەرجىمان ۋە ھاتەملەرنىڭ توپلاشقان ھەمكارلىق جامائىتىدۇر. بۇ جامائەت Plasma ئۈستەلئۈستى مۇھىتى، يۈزلىگەن يۇمشاق دېتال شۇنداقلا ئۇلارنى قوللايدىغان نۇرغۇن ئامبارنى ئىجاد قىلدى. \u003Cbr />\u003Cbr />KDE ھەمكارلىشىش ئاساسىدا ئىش قىلىدۇ، ئورتاق نىشانىمىز دۇنياغا يۇقىرى سۈپەتلىك ئەركىن يۇمشاق يارىتىش، نەتىجە ۋە مەھسۇلاتلارغا بىر ئادەم ياكى شەخس ئىگە بولۇۋالمايدۇ. ھەم باشقىلارنى چەتكە قاقمايدۇ. ھەممە كىشىنىڭ KDE غا \u003Ca href=\"$2\">قاتنىشىپ تۆھپىكار بولۇشى\u003C/a> قارشى ئېلىنىدۇ، بۇنىڭ ئىچىدە سىزمۇ بار. \u003Cbr />\u003Cbr />KDE جامائىتى، يۇمشاق دېتال ۋە مەھسۇلات ھەققىدە تېخىمۇ كۆپ ئۇچۇرغا ئىگە بولماقچى بولسىڭىز \u003Ca href=\"$3\">$3\u003C/a> نى زىيارەت قىلىڭ."
+   },
+   "options_about_license": {
+      "message": "ئىجازەتنامە: \u003Ca href=\"$1\">GNU ئادەتتىكى ئاممىۋى ئىجازەتنامىسىنىڭ 3-نەشرى\u003C/a>"
+   },
+   "options_about_translated_by": {
+      "message": "تەرجىمان: $1"
+   },
+   "options_about_translators": {
+      "message": "ئابدۇقادىر ئابلىز، غەيرەت كەنجى"
+   },
+   "options_heading_krunner": {
+      "message": "Plasma ئىزدەش"
+   },
+   "options_not_supported_os": {
+      "message": "بۇ كېڭەيتىلمە مەزكۇر مەشغۇلات سىستېمىسىنى قوللىمايدۇ."
+   },
+   "options_plugin_breezeScrollBars_description": {
+      "message": "بۇ سىيرىلما بالداققا ئىختىيارى ئۇسلۇب ئىشلەتكەن تور بېكەتنىڭ قىياپىتىگە تەسىر كۆرسىتىشى مۇمكىن."
+   },
+   "options_plugin_breezeScrollBars_title": {
+      "message": "مەيىن شامال ئۇسلۇبىدىكى سىيرىلما بالداقنى ئىشلىتىدۇ"
+   },
+   "options_plugin_downloads_addToRecentDocuments": {
+      "message": "يېقىنقى پۈتۈككە چۈشۈرۈلگەن ھۆججەتنى قوش"
+   },
+   "options_plugin_downloads_inhibitSuspend": {
+      "message": "چۈشۈرۈۋاتقاندا سىستېمىنىڭ ئۇيقۇ ھالىتىگە كىرىشىنىڭ ئالدىنى ئالىدۇ"
+   },
+   "options_plugin_downloads_saveOriginUrl": {
+      "message": "چۈشۈرگەن ھۆججەتنىڭ مەنبە تور ئادرېسىنى ھۆججەت خاسلىقىغا ساقلايدۇ"
+   },
+   "options_plugin_downloads_saveOriginUrl_description": {
+      "message": "ئەسكەرتىش: تور ئادرېسىدا سەزگۈر ئۇچۇر بولۇشى مۇمكىن، ھۆججەتنى باشقىلار زىيارەت قىلغان ياكى باشقىلارغا ھەمبەھىرلىگەندە پاش بولۇپ قېلىشى مۇمكىن"
+   },
+   "options_plugin_downloads_title": {
+      "message": "ئۇقتۇرۇش رايونىدا چۈشۈرۈلگەننى كۆرسەت"
+   },
+   "options_plugin_historyrunner_title": {
+      "message": "توركۆرگۈ تارىخ خاتىرىسىدىن ئىزدە"
+   },
+   "options_plugin_kdeconnect_description": {
+      "message": "ئۇلانمىغا مەزمۇن تىزىملىك تۈرى قوشۇپ \u003Ca href=\"$1\">KDE باغلىنىش\u003C/a> ئارقىلىق تېلېفون ۋە باشقا جۈپلەنگەن ئۈسكۈنىگە يوللاشنى قوزغىتىدۇ."
+   },
+   "options_plugin_kdeconnect_title": {
+      "message": "KDE باغلىنىشى ئارقىلىق يوللايدۇ"
+   },
+   "options_plugin_mpris_description": {
+      "message": "ۋاسىتە تىزگىنى plasmoid نى ئىشلىتىپ تور بېكەتتىكى سىن ۋە ئۈن ياڭراتقۇچنى تىزگىنلىشىگە يول قويىدۇ."
+   },
+   "options_plugin_mpris_media_blocklist_title": {
+      "message": "تۆۋەندىكى دائىرە نامىدىن ۋاسىتە تىزگىنىنى توسىدۇ:"
+   },
+   "options_plugin_mpris_media_sessions_description": {
+      "message": "نۆۋەتتە ياڭرىتىۋاتقان مەزمۇندىن تەپسىلىي سانلىق مەلۇمات ۋە كىچىك سۈرەتنى ئاجرىتىدۇ."
+   },
+   "options_plugin_mpris_media_sessions_title": {
+      "message": "كۈچەيتىلگەن ۋاسىتە تىزگىنى"
+   },
+   "options_plugin_mpris_title": {
+      "message": "ۋاسىتە تىزگىنى"
+   },
+   "options_plugin_purpose_description": {
+      "message": "Adds a \"Share...\" context menu entry."
+   },
+   "options_plugin_purpose_title": {
+      "message": "مەزمۇن ھەمبەھىر"
+   },
+   "options_plugin_tabsrunner_description": {
+      "message": "\u003Ca id=\"$1\" href=\"$2\">Plasma ئىزدەش تەڭشىكى\u003C/a> دە «توركۆرگۈ بەتكۈچ» بۆلىكىنىڭ قوزغىتىلغانلىقىغا كاپالەتلىك قىلىش كېرەك."
+   },
+   "options_plugin_tabsrunner_title": {
+      "message": "«بۇيرۇق ئىجرا قىل» كۆزنىكىدىن توركۆرگۈ بەتكۈچنى ئىزدەيدۇ"
+   },
+   "options_save_failed": {
+      "message": "تەڭشەكنى ساقلىيالمىدى"
+   },
+   "options_save_success": {
+      "message": "تەڭشەك مۇۋەپپەقىيەتلىك ساقلاندى"
+   },
+   "options_tab_about": {
+      "message": "ھەققىدە"
+   },
+   "options_tab_general": {
+      "message": "ئادەتتىكى"
+   },
+   "options_tab_mpris": {
+      "message": "ۋاسىتە تىزگىنى"
+   },
+   "options_title": {
+      "message": "Plasma توپلاشتۇرۇش تەڭشىكى"
+   },
+   "permission_request_already": {
+      "message": "سىز بۇ ئىجازەتنى بەرگەن."
+   },
+   "permission_request_button_request": {
+      "message": "ئىجازەت ئىلتىماسى"
+   },
+   "permission_request_button_revoke": {
+      "message": "ئىجازەتنى بىكار قىل"
+   },
+   "permission_request_historyrunner_1": {
+      "message": "توركۆرگۈنىڭ تارىخ خاتىرىسىنىڭ ئىزدەش نەتىجىسىگە ئېرىشىش ئۈچۈن قوشۇمچە ئىجازەت زۆرۈر."
+   },
+   "permission_request_historyrunner_2": {
+      "message": "بۇ ئىقتىدارنى \u003Ca id=\"$1\" href=\"$2\">Plasma ئىزدەش تەڭشىكى\u003C/a> دىن چەكلىيەلەيسىز."
+   },
+   "permission_request_title": {
+      "message": "قوشۇمچە ئىجازەت زۆرۈر"
+   },
+   "purpose_share": {
+      "message": "ھەمبەھىر…"
+   },
+   "purpose_share_failed_text": {
+      "message": "بۇ مەزمۇننى ھەمبەھىرلىيەلمەيدۇ: $1"
+   },
+   "purpose_share_failed_title": {
+      "message": "ھەمبەھىرلىيەلمىدى"
+   },
+   "purpose_share_finished_text": {
+      "message": "ھەمبەھىرلەنگەن مەزمۇننىڭ ئۇلانمىسى ($1) چاپلاش تاختىسىغا كۆچۈرۈلدى."
+   },
+   "purpose_share_finished_title": {
+      "message": "مەزمۇن ھەمبەھىرلەندى"
+   },
+   "store_description": {
+      "message": "گەرچە Chrome ئارقا سۇپىدا تۇرسىمۇ، ئۈستەلئۈستىدىن توركۆرگۈ ئىقتىدارىنى تىزگىنلەپ، كۆپ ۋەزىپىنى ئەمەلىيلەشتۈرگىلى بولىدۇ. ئۈن ۋە سىن ياڭرىتىشنى باشقۇرۇش، ئۇقتۇرۇش رايونىدىكى چۈشۈرۈۋاتقاننى تەكشۈرۈش، KDE باغلىنىش ئارقىلىق ھۆججەتنى يان تېلېفونغا يوللاش، تېخىمۇ كۆپ ئىقتىدارلار KDE Plasma ئۈستەلئۈستى مۇھىتىدا!\\n\\nبۇ كېڭەيتىلمىنىڭ ئىشلىشى ئۈچۈن چوقۇم plasma-browser-integration بوغچىسىنى ئورنىتىش زۆرۈر. ئەگەر Plasma 5.13 نەشرى ياكى يۇقىرى نەشرىنى ئىشلەتسىڭىز، تارقىتىش نەشرىدىكى يۇمشاق دېتال بوغچىسىنى باشقۇرغۇچتا ئۇنى ئورناتقىلى بولىدۇ.\\n\\nئەسكەرتىش: Debian دە بۇ كېڭەيتىلمىنى قوللىمايدۇ."
+   }
+}

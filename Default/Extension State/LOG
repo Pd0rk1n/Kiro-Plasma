@@ -1,0 +1,5 @@
+2026/12/20-19:30:40.006 d0cc Recovering log #115
+2026/12/20-19:30:40.006 d0cc Level-0 table #117: started
+2026/12/20-19:30:40.010 d0cc Level-0 table #117: 494 bytes OK
+2026/12/20-19:30:40.018 d0cc Delete type=0 #115
+2026/12/20-19:30:40.018 d0cc Delete type=3 #113
