@@ -1,3 +1,5 @@
-2026/12/15-21:33:35.400 1979 Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/shared_proto_db/metadata/MANIFEST-000001
-2026/12/15-21:33:35.401 1979 Recovering log #3
-2026/12/15-21:33:35.402 1979 Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/shared_proto_db/metadata/000003.log 
+2026/12/20-19:30:22.352 ccdc Recovering log #4
+2026/12/20-19:30:22.352 ccdc Level-0 table #6: started
+2026/12/20-19:30:22.354 ccdc Level-0 table #6: 124 bytes OK
+2026/12/20-19:30:22.358 ccdc Delete type=0 #4
+2026/12/20-19:30:22.358 ccdc Delete type=3 #2

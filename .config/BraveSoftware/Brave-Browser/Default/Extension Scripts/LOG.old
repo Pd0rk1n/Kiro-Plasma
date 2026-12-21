@@ -1,3 +1,5 @@
-2026/12/15-21:33:36.260 1966 Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Extension Scripts/MANIFEST-000001
-2026/12/15-21:33:36.262 1966 Recovering log #3
-2026/12/15-21:33:36.262 1966 Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Extension Scripts/000003.log 
+2026/12/20-19:30:23.196 ccc9 Recovering log #4
+2026/12/20-19:30:23.196 ccc9 Level-0 table #6: started
+2026/12/20-19:30:23.198 ccc9 Level-0 table #6: 162 bytes OK
+2026/12/20-19:30:23.200 ccc9 Delete type=0 #4
+2026/12/20-19:30:23.200 ccc9 Delete type=3 #2

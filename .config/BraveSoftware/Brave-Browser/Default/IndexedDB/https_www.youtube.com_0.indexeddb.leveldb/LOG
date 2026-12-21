@@ -1,3 +1,12 @@
-2026/12/17-22:09:10.981 6634 Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
-2026/12/17-22:09:10.982 6634 Recovering log #915
-2026/12/17-22:09:10.985 6634 Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000915.log 
+2026/12/20-19:30:42.463 d0ba Recovering log #915
+2026/12/20-19:30:42.471 d0ba Level-0 table #919: started
+2026/12/20-19:30:42.482 d0ba Level-0 table #919: 1791706 bytes OK
+2026/12/20-19:30:42.487 d0ba Delete type=0 #915
+2026/12/20-19:30:42.487 d0ba Delete type=3 #1
+2026/12/20-19:30:42.499 d0cb Moved #919 to level-1 1791706 bytes OK: files[ 0 1 1 0 0 0 0 ]
+2026/12/20-19:30:46.453 d0ba Compacting 1@1 + 1@2 files
+2026/12/20-19:30:46.459 d0ba Generated table #921@1: 751 keys, 168422 bytes
+2026/12/20-19:30:46.459 d0ba Compacted 1@1 + 1@2 files => 168422 bytes
+2026/12/20-19:30:46.459 d0ba compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/20-19:30:46.460 d0ba Delete type=2 #919
+2026/12/20-19:30:46.460 d0ba Delete type=2 #917

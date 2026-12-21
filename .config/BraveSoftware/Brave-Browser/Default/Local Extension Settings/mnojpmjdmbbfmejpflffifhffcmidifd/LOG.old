@@ -1,21 +1,3 @@
-2026/12/15-21:33:35.843 1966 Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Local Extension Settings/mnojpmjdmbbfmejpflffifhffcmidifd/MANIFEST-000001
-2026/12/15-21:33:35.844 1966 Recovering log #3100
-2026/12/15-21:33:35.844 1966 Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Local Extension Settings/mnojpmjdmbbfmejpflffifhffcmidifd/003100.log 
-2026/12/15-22:56:40.742 196a Level-0 table #3105: started
-2026/12/15-22:56:40.761 196a Level-0 table #3105: 588938 bytes OK
-2026/12/15-22:56:40.763 196a Delete type=0 #3100
-2026/12/15-23:00:40.822 196a Level-0 table #3107: started
-2026/12/15-23:00:40.836 196a Level-0 table #3107: 567884 bytes OK
-2026/12/15-23:00:40.838 196a Delete type=0 #3104
-2026/12/15-23:10:41.021 196a Compacting 1@0 + 1@1 files
-2026/12/15-23:10:41.035 196a Generated table #3108@0: 18 keys, 144940 bytes
-2026/12/15-23:10:41.035 196a Compacted 1@0 + 1@1 files => 144940 bytes
-2026/12/15-23:10:41.036 196a compacted to: files[ 0 1 1 0 0 0 0 ]
-2026/12/15-23:10:41.037 196a Delete type=2 #3107
-2026/12/15-23:10:41.037 196a Delete type=2 #3105
-2026/12/15-23:50:41.789 196a Compacting 1@1 + 1@2 files
-2026/12/15-23:50:41.800 196a Generated table #3109@1: 8 keys, 144713 bytes
-2026/12/15-23:50:41.800 196a Compacted 1@1 + 1@2 files => 144713 bytes
-2026/12/15-23:50:41.801 196a compacted to: files[ 0 0 1 0 0 0 0 ]
-2026/12/15-23:50:41.801 196a Delete type=2 #3102
-2026/12/15-23:50:41.801 196a Delete type=2 #3108
+2026/12/20-19:30:22.791 ccc9 Recovering log #3112
+2026/12/20-19:30:22.794 ccc9 Delete type=0 #3112
+2026/12/20-19:30:22.794 ccc9 Delete type=3 #3110

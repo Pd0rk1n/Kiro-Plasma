@@ -196,7 +196,7 @@ plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
 [Containments][43][Wallpaper][org.kde.image][General]
-Image=file:///home/pd0rk1n/.config/variety/wallpaper/wallpaper-auto-rotated-f313e5a5b3acb88955b269f78705cf31.jpg
+Image=file:///home/pd0rk1n/.config/variety/wallpaper/wallpaper-auto-rotated-4f795bae2a44131f1590e62c9c0c0abd.jpg
 SlidePaths=/home/pd0rk1n/.local/share/wallpapers/,/usr/share/wallpapers/
 
 [Containments][46]
@@ -213,7 +213,7 @@ plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
 [Containments][46][Wallpaper][org.kde.image][General]
-Image=file:///home/pd0rk1n/.config/variety/wallpaper/wallpaper-auto-rotated-f313e5a5b3acb88955b269f78705cf31.jpg
+Image=file:///home/pd0rk1n/.config/variety/wallpaper/wallpaper-auto-rotated-4f795bae2a44131f1590e62c9c0c0abd.jpg
 
 [Containments][47]
 activityId=

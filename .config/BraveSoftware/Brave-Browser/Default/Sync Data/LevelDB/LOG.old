@@ -1,3 +1,3 @@
-2026/12/15-21:33:35.107 196a Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Sync Data/LevelDB/MANIFEST-000001
-2026/12/15-21:33:35.108 196a Recovering log #63
-2026/12/15-21:33:35.109 196a Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Sync Data/LevelDB/000063.log 
+2026/12/20-19:30:22.134 ccc9 Recovering log #68
+2026/12/20-19:30:22.137 ccc9 Delete type=3 #66
+2026/12/20-19:30:22.137 ccc9 Delete type=0 #68
